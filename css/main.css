@@ -1,0 +1,28 @@
+body {
+  font-family: georgia;
+  padding-top: 50px;
+}
+.motto {
+  text-align: center;
+  font-size: 40;
+}
+.motto > a {
+  text-decoration: none;
+}
+.motto > a:hover {
+  text-decoration: none;
+}
+.presentation {
+  padding: 40px 150px;
+  text-align: left;
+  max-width: 900px;
+}
+a {
+  color: #333;
+  text-decoration: underline dotted;
+}
+a:hover {
+  color: #333;
+  font-style: bold;
+  text-decoration: underline dotted;
+}
