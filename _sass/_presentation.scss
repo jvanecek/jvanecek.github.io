@@ -1,0 +1,34 @@
+.motto {
+  padding: 40px 150px;
+  text-align: center;
+  font-size: 40px;
+}
+
+.motto > a {
+  color: $grey-color-dark; 
+  text-decoration: none;
+}
+
+.motto > a:hover {
+  color: $grey-color-dark; 
+  font-style: bold;
+  text-decoration: none;
+}
+
+.presentation {
+  padding: 100px 150px;
+  text-align: left;
+  max-width: -webkit-calc(#{$content-width} - (#{$spacing-unit}));
+  max-width:     calc(#{$content-width} - (#{$spacing-unit}));
+}
+
+.presentation > a {
+  color: $grey-color-dark;
+  text-decoration: underline dotted;
+}
+
+.presentation > a:hover {
+  color: $grey-color-dark;
+  font-style: bold;
+  text-decoration: underline dotted;
+}

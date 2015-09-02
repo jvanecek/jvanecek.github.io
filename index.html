@@ -1,37 +1,14 @@
-<!DOCTYPE>
-<html lang="en">
-<head> 
-  <title>JV's 127.0.0.1</title>
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css">
-  <link rel="stylesheet" href="css/main.css">
-</head>
-<body>
-  <div id="myCarousel" class="carousel slide" data-ride="carousel" data-interval="false">
-    <div class="carousel-inner" role="listbox">
-      <div class="item active">
-        <div class="motto"><a href="#myCarousel" role="button" data-slide="next">Be curious.</a></div>
-      </div>
-      <div class="item">
-        <div class="presentation">
-          <p>Me, <b>Juan Vanecek</b>. Home town, <b>Buenos Aires, Argentina</b>. </p>
+---
+title: JV's 127.0.0.1
+layout: presentation
+motto: Be curious
+---
 
-          <p>Study computer science; work as a developer; in love of music, reading and living; curious about pretty much everything that makes the world tick.</p>
+<p>Me, <b>Juan Vanecek</b>. Home town, <b>Buenos Aires, Argentina</b>. </p>
 
-          <p>A more technical presentation sheet in my <a href="https://docs.google.com/document/d/1DMJ18GxaixDr9onR7D9b0fU8FuwvK34zRDLQfdLwVZ4/pub?embedded=true" target="_blank">resume</a>.</p>
+<p>Study computer science; work as a developer; in love of music, reading and living; curious about pretty much everything that makes the world tick.</p>
 
-          <p>Contact through <a href="mailto:inbox@jvanecek.me?Subject=Contacto">email</a> or <a href="https://ar.linkedin.com/pub/juan-vanecek/31/922/370">LinkedIn</a>.
-        </div>
-      </div>
-    </div>
-  </div>
-  <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
-  <!-- Include all compiled plugins (below), or include individual files as needed -->
-  <script src="//maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
-  <script type="text/javascript">
-    $(document).ready(function(){
-      $('.carousel').carousel();
-    });
-  </script>
-</body>
-</html>
+<p>A more technical presentation sheet in my <a href="{{ site.resume_link }}" target="_blank">resume</a>.</p>
+
+<p>Contact through <a href="mailto:{{ site.email }}?Subject=Contacto">email</a> or <a href="{{ site.linkedin }}">LinkedIn</a>.
+ 
