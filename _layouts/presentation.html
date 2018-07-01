@@ -1,31 +1,15 @@
 <!DOCTYPE html>
 <html>
-
   {% include head.html %}
-
   <body>
-    
-    <div id="myCarousel" class="carousel slide" data-ride="carousel" data-interval="false">
-      <div class="carousel-inner" role="listbox">
-        <div class="item active">
-          <div class="motto"><a href="#myCarousel" role="button" data-slide="next">{{ page.motto }}</a></div>
-        </div>
-        <div class="item">
-          <div class="presentation">
-              {{ content }}
-          </div>
-        </div>
+    <div id="fullpage" class="container">
+      <div class="section">
+          <div class="motto">{{ page.motto }}</div>
+      </div>
+      <div id="presentation-section" class="section presentation">
+        {{ content }}
       </div>
     </div>
-
-    <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
-    <!-- Include all compiled plugins (below), or include individual files as needed -->
-    <script src="//maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
-    <script type="text/javascript">
-      $(document).ready(function(){
-        $('.carousel').carousel();
-      });
-    </script>
+    {% include libraries.html %}
   </body>
 </html>
