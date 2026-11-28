@@ -14,3 +14,7 @@ instagram_account: "https://instagram.com/juan.vanecek"
 
 # Build settings
 markdown: kramdown
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
