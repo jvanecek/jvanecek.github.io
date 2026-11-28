@@ -1,12 +1,12 @@
 # Site settings
 title: JV's 127.0.0.1
-email: inbox@jvanecek.me
+email: inbox@jvanecek.dev
 description: > # this means to ignore newlines until "baseurl:"
   Write an awesome description for your new site here. You can edit this
   line in _config.yml. It will appear in your document head meta (for
   Google search results) and in your feed.xml site description.
 baseurl: "" # the subpath of your site, e.g. /blog/
-url: "http://jvanecek.me" # the base hostname & protocol for your site
+url: "https://jvanecek.dev" # the base hostname & protocol for your site
 github_username: jvanecek
 linkedin: "https://ar.linkedin.com/pub/juan-vanecek/31/922/370"
 resume_link: "https://docs.google.com/document/d/1DMJ18GxaixDr9onR7D9b0fU8FuwvK34zRDLQfdLwVZ4/pub?embedded=true"
